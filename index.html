@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>InverPro — Soluciones de Inversión</title>
+  <meta name="description" content="InverPro: información y gestión de inversiones en bolsa para clientes e inversores — estrategias corto, medio y largo plazo.">
+  <style>
+    :root{--accent:#0ea5e9;--accent-2:#0369a1;--bg:#f6fbff;--card:#ffffff;--muted:#6b7280;--success:#10b981}
+    *{box-sizing:border-box}
+    body{font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; margin:0; background:var(--bg); color:#0f172a; -webkit-font-smoothing:antialiased}
+    .container{max-width:1100px;margin:0 auto;padding:1rem}
+    header{background:linear-gradient(90deg,var(--accent),var(--accent-2)); color:white;padding:2.25rem 1rem;border-bottom-left-radius:18px;border-bottom-right-radius:18px}
+    header .top{display:flex;justify-content:space-between;align-items:center;gap:1rem}
+    .brand{display:flex;align-items:center;gap:.75rem;font-weight:700}
+    .brand .logo{width:44px;height:44px;border-radius:10px;background:rgba(255,255,255,.12);display:grid;place-items:center;font-weight:800}
+    nav a{color:rgba(255,255,255,.95);text-decoration:none;margin-left:.75rem}
+    h1{margin:0 0 .5rem;font-size:clamp(1.6rem,2.4vw,2.4rem)}
+    p.lead{margin:0;font-weight:500;opacity:.95}
+    main{padding:2rem 1rem}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1rem}
+    .card{background:var(--card);padding:1rem;border-radius:12px;box-shadow:0 8px 22px rgba(16,24,40,.06)}
+    .hero{display:grid;grid-template-columns:1fr 420px;gap:1rem;align-items:center}
+    .kpi{display:flex;gap:1rem;margin-top:1rem}
+    .kpi .item{background:rgba(2,6,23,.03);padding:.6rem 1rem;border-radius:10px}
+    .btn{display:inline-block;padding:.7rem 1rem;border-radius:10px;background:var(--accent);color:white;text-decoration:none;font-weight:600}
+    footer{padding:1.25rem;background:transparent;color:var(--muted);text-align:center;margin-top:2rem}
+    form{display:grid;gap:.5rem}
+    input,textarea,select{width:100%;padding:.6rem;border-radius:8px;border:1px solid #e6eef6}
+    .muted{color:var(--muted);font-size:.95rem}
+    .center{text-align:center}
+    .badge{display:inline-block;padding:.25rem .5rem;border-radius:999px;background:rgba(2,6,23,.04);font-weight:600}
+    .plans{display:flex;gap:1rem;flex-wrap:wrap}
+    .plan{flex:1;min-width:220px;padding:1rem;border-radius:12px;border:1px solid rgba(2,6,23,.04)}
+    .calc{display:grid;gap:.5rem}
+    .testimonials{display:flex;gap:1rem;flex-wrap:wrap}
+    .testimonial{flex:1;min-width:220px;padding:1rem;border-radius:12px;background:linear-gradient(180deg,#ffffff,#f8fbff);box-shadow:0 6px 18px rgba(16,24,40,.04)}
+    @media (max-width:880px){.hero{grid-template-columns:1fr;}.kpi{flex-direction:column}.hero-right{order:-1}}
+    @media (prefers-color-scheme:dark){:root{--bg:#041226;--card:#071827;color:#e6eef6}}
+    /* small helper */
+    .muted-small{color:var(--muted);font-size:.9rem}
+  </style>
+</head>
+<body class="bg-gray-50 text-gray-900">
+    <header class="bg-blue-800 text-white py-6 shadow-lg">
+        <div class="max-w-6xl mx-auto px-6 flex justify-between items-center">
+            <h1 class="text-3xl font-bold tracking-wide">InverPro Global</h1>
+            <nav class="space-x-6 text-lg font-medium">
+                <a href="#servicios" class="hover:text-yellow-300">Servicios</a>
+                <a href="#planes" class="hover:text-yellow-300">Planes</a>
+                <a href="#equipo" class="hover:text-yellow-300">Equipo</a>
+                <a href="#contacto" class="hover:text-yellow-300">Contacto</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="bg-blue-900 text-white py-28 text-center">
+        <h2 class="text-5xl font-bold mb-6">Inversiones Inteligentes a Nivel Internacional</h2>
+        <p class="text-xl max-w-3xl mx-auto">Somos una empresa global dedicada a guiar a nuevos inversionistas y expertos en la creación, manejo y crecimiento de su portafolio con estrategias modernas, seguras y altamente rentables.</p>
+        <a href="#contacto" class="mt-8 inline-block bg-yellow-400 text-black px-6 py-3 text-xl rounded-lg font-bold hover:bg-yellow-300">Comienza Hoy</a>
+    </section>
+
+    <section id="servicios" class="py-20 max-w-6xl mx-auto px-6">
+        <h3 class="text-4xl font-bold text-center mb-12">Nuestros Servicios Internacionales</h3>
+        <div class="grid md:grid-cols-3 gap-10">
+            <div class="bg-white p-8 shadow-lg rounded-2xl">
+                <h4 class="text-2xl font-bold mb-4">Asesoría Personalizada</h4>
+                <p>Evaluamos tu perfil y diseñamos una estrategia de inversión adaptada para maximizar tus resultados.</p>
+            </div>
+            <div class="bg-white p-8 shadow-lg rounded-2xl">
+                <h4 class="text-2xl font-bold mb-4">Gestión de Portafolios</h4>
+                <p>Nos encargamos de administrar tus inversiones con visión global para generar crecimiento sostenible.</p>
+            </div>
+            <div class="bg-white p-8 shadow-lg rounded-2xl">
+                <h4 class="text-2xl font-bold mb-4">Capacitación Financiera</h4>
+                <p>Cursos y talleres para dominar el mundo de la bolsa, criptomonedas, FOREX y más.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="planes" class="bg-gray-100 py-20">
+        <h3 class="text-4xl font-bold text-center mb-12">Planes de Inversión</h3>
+        <div class="max-w-6xl mx-auto px-6 grid md:grid-cols-3 gap-10">
+            <div class="bg-white p-8 shadow-xl rounded-2xl border">
+                <h4 class="text-2xl font-bold mb-4">Corto Plazo</h4>
+                <p>Ideal para inversionistas que buscan ganancias rápidas con riesgo controlado.</p>
+                <p class="mt-4 font-bold text-xl">Rango: 3–6 meses</p>
+            </div>
+            <div class="bg-white p-8 shadow-xl rounded-2xl border-2 border-blue-700">
+                <h4 class="text-2xl font-bold mb-4 text-blue-700">Mediano Plazo</h4>
+                <p>Balance perfecto entre estabilidad y rendimiento continuo.</p>
+                <p class="mt-4 font-bold text-xl">Rango: 6–18 meses</p>
+            </div>
+            <div class="bg-white p-8 shadow-xl rounded-2xl border">
+                <h4 class="text-2xl font-bold mb-4">Largo Plazo</h4>
+                <p>Construcción de riqueza sostenible y crecimiento profundo.</p>
+                <p class="mt-4 font-bold text-xl">Rango: 18+ meses</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="equipo" class="py-20 max-w-6xl mx-auto px-6">
+        <h3 class="text-4xl font-bold text-center mb-12">Nuestro Equipo Global</h3>
+        <div class="grid md:grid-cols-3 gap-10">
+            <div class="bg-white p-8 rounded-2xl shadow-lg text-center">
+                <h4 class="text-2xl font-bold">Directora General</h4>
+                <p class="mt-2 text-gray-600">Líder con experiencia en mercados internacionales y estrategias corporativas.</p>
+            </div>
+            <div class="bg-white p-8 rounded-2xl shadow-lg text-center">
+                <h4 class="text-2xl font-bold">Analista Financiero Senior</h4>
+                <p class="mt-2 text-gray-600">Experto en bolsa global, derivados, criptomonedas y análisis técnico.</p>
+            </div>
+            <div class="bg-white p-8 rounded-2xl shadow-lg text-center">
+                <h4 class="text-2xl font-bold">Gestor de Portafolios</h4>
+                <p class="mt-2 text-gray-600">Optimiza inversiones para maximizar ganancias con riesgo controlado.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contacto" class="bg-blue-800 text-white py-20 text-center">
+        <h3 class="text-4xl font-bold mb-6">Contáctanos</h3>
+        <p class="mb-6 text-lg">Da el primer paso hacia una vida financiera más sólida e inteligente.</p>
+        <form class="max-w-xl mx-auto bg-white text-black p-8 rounded-2xl shadow-2xl">
+            <input class="w-full p-3 rounded-lg border mb-4" type="text" placeholder="Nombre completo">
+            <input class="w-full p-3 rounded-lg border mb-4" type="email" placeholder="Correo electrónico">
+            <textarea class="w-full p-3 rounded-lg border mb-4" placeholder="Mensaje"></textarea>
+            <button class="w-full bg-blue-700 text-white py-3 rounded-lg font-bold hover:bg-blue-600">Enviar</button>
+        </form>
+    </section>
+
+    <footer class="bg-black text-white py-6 text-center">
+        <p>© 2025 InverPro Global — Empresa Internacional de Inversiones</p>
+        <p class="text-sm mt-2 opacity-70">*La inversión conlleva riesgos. Esta página es un prototipo informativo.*</p>
+    </footer>
+</body>
+</html>
